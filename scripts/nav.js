@@ -1,5 +1,5 @@
 /**
- * Fantasy Shop: shared navigation.
+ * GoodSmith: shared navigation.
  *
  * Renders the navbar into `<nav class="navbar">` on every page, so the 15 pages share one
  * source without a build step. Handles the account/cart/language dropdowns (click, keyboard,
@@ -30,12 +30,12 @@
   function renderNavbar() {
     dom.navbar.innerHTML = `
       <div class="navbar__inner">
-        <a class="navbar__brand u-shadow-black" href="./index.html" aria-label="Fantasy Shop home">
+        <a class="navbar__brand u-shadow-black" href="./index.html" aria-label="GoodSmith home">
           <img
-            src="./assets/logos/logo.svg"
+            src="./assets/logos/logo-dark.svg"
             alt=""
-            width="778"
-            height="315"
+            width="293"
+            height="70"
             draggable="false"
             class="navbar__logo"
           />

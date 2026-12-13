@@ -1,6 +1,6 @@
 {
-  "name": "Fantasy Shop",
-  "short_name": "Fantasy Shop",
+  "name": "GoodSmith",
+  "short_name": "GoodSmith",
   "description": "A fictional multi-page clothing store built with HTML, CSS, and vanilla JavaScript.",
   "start_url": "./",
   "scope": "./",

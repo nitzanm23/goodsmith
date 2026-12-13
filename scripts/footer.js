@@ -1,5 +1,5 @@
 /**
- * Fantasy Shop: shared footer.
+ * GoodSmith: shared footer.
  *
  * Renders the footer into `<footer class="footer">` on every page and keeps the copyright year
  * current. Social and app-store controls are `data-demo` buttons handled by demo-notice.js,
@@ -69,14 +69,14 @@
             <img
               src="./assets/logos/logo.svg"
               class="footer__brand-image u-shadow-black"
-              alt="Fantasy Shop"
-              width="778"
-              height="315"
+              alt="GoodSmith"
+              width="293"
+              height="70"
               draggable="false"
               loading="lazy"
             />
             <p class="footer__column-text">
-              Fantasy Shop is an online retail store known for its imaginative products for everyone.
+              GoodSmith is an online retail store known for its imaginative products for everyone.
               It offers everything from realistic essentials to magical, unique products that bring a
               touch of fantasy into everyday life.
             </p>
@@ -114,7 +114,7 @@
       <section class="footer__copyright" aria-label="Copyright and legal">
         <p class="footer__disclaimer u-shadow-black">Fictional store brand · Portfolio demonstration</p>
         <p class="u-shadow-black">
-          &copy; ${new Date().getFullYear()} Fantasy Shop. Built by
+          &copy; ${new Date().getFullYear()} GoodSmith. Built by
           <a class="footer__credit-link" href="${PORTFOLIO_URL}" target="_blank" rel="noopener noreferrer">${ICON("code")} NM Dev.</a>
         </p>
         <div class="u-divider u-shadow-black"></div>

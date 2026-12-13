@@ -1,5 +1,5 @@
 /**
- * Fantasy Shop: product page gallery and size selector.
+ * GoodSmith: product page gallery and size selector.
  *
  * The large gallery image is a CSS background (it fills and crops the frame), so assistive
  * technology learns which image is shown from the thumbnail marked aria-pressed="true",

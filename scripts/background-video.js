@@ -1,5 +1,5 @@
 /**
- * Fantasy Shop: decorative background videos.
+ * GoodSmith: decorative background videos.
  *
  * Videos marked `data-background-video` ship without `autoplay`: this script starts them only
  * when motion is allowed, and adds a Pause/Play button to each one (WCAG 2.2.2 asks for a way

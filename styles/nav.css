@@ -1,5 +1,5 @@
 /**
- * Fantasy Shop: shared navbar.
+ * GoodSmith: shared navbar.
  *
  * Styles the markup that scripts/nav.js renders on every page. The desktop dropdowns open on
  * hover for mouse users and through the `.is-open` class for click and keyboard. The mobile
@@ -43,15 +43,14 @@
   width: max-content;
 }
 
+/* Light lettering over the hero, dark lettering once the bar turns light on scroll */
 .navbar__logo {
   width: auto;
   height: clamp(50px, 6vw, 60px);
-  filter: invert(100%);
-  transition: filter var(--transition-base);
 }
 
 .navbar.is-scrolled .navbar__logo {
-  filter: none;
+  content: url("../assets/logos/logo.svg");
 }
 
 /* ========== SEARCH ========== */

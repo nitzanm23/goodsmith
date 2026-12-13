@@ -2,14 +2,14 @@
 
 <div align="center">
 
-  <img src="./assets/logos/logo.svg" alt="Fantasy Shop logo" width="420" />
+  <img src="./assets/logos/logo.svg" alt="GoodSmith logo" width="420" />
 
-  <h1>🛍️ Fantasy Shop</h1>
+  <h1>🛍️ GoodSmith</h1>
 
   <h3>A multi-page online store demo built with HTML, CSS, and vanilla JavaScript.</h3>
 
   <p>
-    <a href="https://nitzanm23.github.io/fantasy-shop/">
+    <a href="https://nitzanm23.github.io/goodsmith/">
       <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit-4CAF50?style=for-the-badge" alt="Open the live demo" />
     </a>
   </p>
@@ -18,22 +18,22 @@
     <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
     <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white" alt="CSS3" />
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
-    <a href="https://github.com/nitzanm23/fantasy-shop/actions/workflows/ci.yml">
-      <img src="https://github.com/nitzanm23/fantasy-shop/actions/workflows/ci.yml/badge.svg" alt="CI status" />
+    <a href="https://github.com/nitzanm23/goodsmith/actions/workflows/ci.yml">
+      <img src="https://github.com/nitzanm23/goodsmith/actions/workflows/ci.yml/badge.svg" alt="CI status" />
     </a>
   </p>
 
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="Fantasy Shop demo: opening screen, hero video, product carousel, demo notice, collections, and product gallery" width="100%" />
+  <img src="./docs/demo.gif" alt="GoodSmith demo: opening screen, hero video, product carousel, demo notice, collections, and product gallery" width="100%" />
 </p>
 
 ---
 
 ## 🎯 Overview
 
-**Fantasy Shop** is a 15-page storefront for a fictional brand, built as a portfolio project with semantic HTML, modular CSS, and vanilla JavaScript.
+**GoodSmith** is a 15-page storefront for a fictional brand, built as a portfolio project with semantic HTML, modular CSS, and vanilla JavaScript.
 
 The home page and product cards follow the kunaal438 e-commerce tutorial credited below. I expanded it into a full site: product, search, sign-up, log-in, profile, about, careers, contact, four legal pages, and a 404 page. All pages share one navbar and footer component.
 
@@ -75,7 +75,7 @@ The home page and product cards follow the kunaal438 e-commerce tutorial credite
 ## 📁 Project Structure
 
 ```text
-fantasy-shop/
+goodsmith/
 ├── index.html, product.html, search.html, …   # 15 pages
 ├── manifest.webmanifest  # home screen name, colors, and icons
 ├── sitemap.xml           # page list for search engines, linked from the root robots.txt
@@ -132,8 +132,8 @@ Checked in Chrome on all 15 pages at five widths (360-1440px), including keyboar
 
 <table>
   <tr>
-    <td width="64%" valign="top"><img src="./docs/screenshots/desktop.png" alt="Fantasy Shop home page on desktop" width="100%" /></td>
-    <td width="18%" valign="top"><img src="./docs/screenshots/mobile.png" alt="Fantasy Shop home page on mobile" width="100%" /></td>
+    <td width="64%" valign="top"><img src="./docs/screenshots/desktop.png" alt="GoodSmith home page on desktop" width="100%" /></td>
+    <td width="18%" valign="top"><img src="./docs/screenshots/mobile.png" alt="GoodSmith home page on mobile" width="100%" /></td>
     <td width="18%" valign="top"><img src="./docs/screenshots/mobile-menu.png" alt="Open mobile navigation menu" width="100%" /></td>
   </tr>
 </table>
@@ -168,6 +168,7 @@ Checked in Chrome on all 15 pages at five widths (360-1440px), including keyboar
 ## 🙏 Credits & License
 
 - **Tutorial:** [How to make an e-commerce website with HTML, CSS and JS](https://dev.to/kunaal438/how-to-make-an-e-commerce-website-with-html-css-and-js-3aon) by kunaal438 (Modern Web).
+- **Artwork:** The logo, the mark, and the app icons are my own design.
 - **Photos & videos:** From the original project files. Their sources are not documented. The product page photos show a real brand's football kit, and the brand names on the site are fictional.
 - **Libraries & fonts:** Fredoka (OFL 1.1), Font Awesome Free icons (CC BY 4.0), and flag-icons (MIT). License files are in `vendor/`.
 - **License:** My own code is released under the [MIT License](LICENSE). Third-party assets above keep their own terms.

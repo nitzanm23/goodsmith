@@ -1,5 +1,5 @@
 /**
- * Fantasy Shop: "demo only" notice.
+ * GoodSmith: "demo only" notice.
  *
  * Cart, wishlist, social login, language switching, and similar features have no backend in
  * this portfolio demo. Their controls carry `data-demo="<feature>"`. Clicking one shows a short

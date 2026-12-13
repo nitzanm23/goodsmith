@@ -1,5 +1,5 @@
 /**
- * Fantasy Shop: home page opening screen.
+ * GoodSmith: home page opening screen.
  *
  * Loaded in <head> without `defer`, so `.is-loading` is set on <html> before the first paint
  * and the page never flashes. With JavaScript disabled the class is never added and the page

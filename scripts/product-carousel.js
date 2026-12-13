@@ -1,5 +1,5 @@
 /**
- * Fantasy Shop: product carousels.
+ * GoodSmith: product carousels.
  *
  * Used by the home page sections and "Best sellers" on the product page. Previous/Next buttons
  * scroll the list and wrap around at both ends. Auto-scroll is a gentle extra: it never runs
