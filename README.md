@@ -68,7 +68,7 @@ The home page and product cards follow the kunaal438 e-commerce tutorial credite
 - **Fredoka:** self-hosted variable font in `vendor/fonts/`
 - **Font Awesome Free 6.7.2:** 28 icons in one SVG sprite (`assets/icons/icons.svg`)
 - **flag-icons:** two flag SVGs for the language menu
-- **GitHub Actions:** HTML validation, Lighthouse CI, and GitHub Pages deployment
+- **GitHub Actions:** Prettier check, HTML validation, Lighthouse CI, and GitHub Pages deployment
 
 ---
 
@@ -120,7 +120,7 @@ Then open `http://localhost:8000`. No `npm install` or build step is needed. Ope
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `html-validate` checks all 15 pages, and Lighthouse CI checks four representative pages and fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): Prettier checks the formatting, `html-validate` checks all 15 pages, and Lighthouse CI checks four representative pages and fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
 
 ### Testing
 
