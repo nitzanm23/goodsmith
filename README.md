@@ -29,7 +29,7 @@
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="GoodSmith demo: opening screen, hero video, product carousel, demo notice, collections, and product gallery" width="100%" />
+  <img src="./docs/demo.gif" alt="GoodSmith demo: opening screen, hero video, product carousel, demo notice, collections, and product gallery" width="640" />
 </p>
 
 ---
