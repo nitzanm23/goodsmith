@@ -361,6 +361,15 @@
   padding: 0;
 }
 
+/* The store's sections, the same links as the bar under the header on wide screens */
+.navbar__mobile-shop {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.navbar__mobile-shop .navbar__mobile-link:first-child {
+  grid-column: 1 / -1;
+}
+
 .navbar__mobile-link {
   display: block;
   width: 100%;
