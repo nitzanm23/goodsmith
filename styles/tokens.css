@@ -136,5 +136,5 @@
   --z-dropdown: 200;
   --z-overlay: 1000;
   --z-loader: 9999;
-  --z-notice: 10000; /* Skip link and demo notice sit above everything, including the loader. */
+  --z-notice: 10000; /* Skip link and demo notice sit above everything, including the loader */
 }

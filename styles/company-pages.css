@@ -469,7 +469,7 @@
 .contact-info-list__item {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  /* Long email addresses wrap on narrow phones */
+  /* Long email addresses wrap on narrow phones. */
   overflow-wrap: anywhere;
   align-items: center;
   gap: var(--space-4);

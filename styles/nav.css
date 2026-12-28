@@ -43,7 +43,7 @@
   width: max-content;
 }
 
-/* Light lettering over the hero, dark lettering once the bar turns light on scroll */
+/* Light lettering over the hero, dark lettering once the bar turns light on scroll. */
 .navbar__logo {
   width: auto;
   height: clamp(50px, 6vw, 60px);
@@ -361,7 +361,7 @@
   padding: 0;
 }
 
-/* The store's sections, the same links as the bar under the header on wide screens */
+/* The store's sections, the same links as the bar under the header on wide screens. */
 .navbar__mobile-shop {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
