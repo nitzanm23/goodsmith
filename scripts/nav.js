@@ -3,7 +3,7 @@
  *
  * Renders the navbar into `<nav class="navbar">` on every page, so the 15 pages share one
  * source without a build step. Handles the account/cart/language dropdowns (click, keyboard,
- * Escape, outside click), the mobile menu (the store's sections, account, cart and language, with
+ * Escape, outside click), the mobile menu (the store's sections, account, cart, and language, with
  * an inert background and focus return), and the scroll state.
  * Cart, language, and similar actions are `data-demo` buttons handled by demo-notice.js.
  */
