@@ -104,7 +104,7 @@ goodsmith/
 │   └── page-loader.js    # home page opening screen (runs before first paint)
 ├── vendor/               # self-hosted font and license files
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate, and Lighthouse settings
 ```
 
 ---
